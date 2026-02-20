@@ -1,0 +1,40 @@
+/* Estilos específicos para a página de contato */
+
+.secao-coordenadores {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.card-coordenador {
+    background-color: #f4f7f9;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 400px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.08);
+}
+
+.card-coordenador h3 {
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+.botao-whatsapp {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0px 2px 8px rgba(37,211,102,0.3);
+}
+
+.botao-whatsapp:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 15px rgba(37,211,102,0.5);
+}

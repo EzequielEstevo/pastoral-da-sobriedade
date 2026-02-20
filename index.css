@@ -1,0 +1,251 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7f9;
+    line-height: 1.6;
+    animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ---------- CABEÇALHO ---------- */
+.cabecalho {
+    background-color: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.cabecalho h1 {
+    margin: 10px 0;
+    font-size: 28px;
+}
+
+.cabecalho p {
+    margin: 5px 0;
+    font-size: 16px;
+    font-style: italic;
+}
+
+/* ---------- MENU NAVEGAÇÃO ---------- */
+.menu {
+    background-color: #1565c0;
+    text-align: center;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+}
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #0bd626;
+    transition: width 0.3s ease;
+}
+
+.menu a:hover {
+    color: #0bd626;
+    transform: translateY(-2px);
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #e3f2fd;
+}
+
+.hero h2 {
+    color: #0d47a1;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* ---------- BOTÕES ---------- */
+.botao, .botao-contato {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #0d47a1;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.botao:hover, .botao-contato:hover {
+    background-color: #08306b;
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ---------- SEÇÃO MISSÃO ---------- */
+.secao-missao {
+    padding: 50px 20px;
+    background-color: #ffffff;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.missao-card {
+    background-color: #f4f7f9;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideUp 0.6s ease-out;
+}
+
+.missao-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.12);
+}
+
+.missao-card h3 {
+    color: #0d47a1;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.missao-card p {
+    color: #333;
+    line-height: 1.5;
+}
+
+/* ---------- SEÇÃO ENCONTROS ---------- */
+.secao-encontros {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.secao-encontros h2 {
+    color: #0d47a1;
+    margin-bottom: 30px;
+}
+
+.bloco-encontro {
+    background-color: #e3f2fd;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.bloco-encontro:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.12);
+}
+
+.bloco-encontro h3 {
+    color: #0d47a1;
+    margin-top: 0;
+}
+
+.bloco-encontro .local {
+    color: #0d47a1;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* ---------- SEÇÃO CONTATO ---------- */
+.secao-contato {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #e3f2fd;
+}
+
+.secao-contato h2 {
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+/* ---------- COORDENADORES ---------- */
+.secao-coordenadores {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.secao-coordenadores h2 {
+    color: #0d47a1;
+    margin-bottom: 30px;
+}
+
+.card-coordenador {
+    background-color: #f4f7f9;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 400px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideUp 0.6s ease-out;
+}
+
+.card-coordenador:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.12);
+}
+
+.card-coordenador h3 {
+    color: #0d47a1;
+    margin-top: 0;
+}
+
+/* ---------- RODAPÉ ---------- */
+.rodape {
+    background-color: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
