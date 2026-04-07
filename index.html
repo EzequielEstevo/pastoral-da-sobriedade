@@ -3,7 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pastoral da Sobriedade</title>
+    <title>Pastoral da Sobriedade - Oficial</title>
+    <meta name="description" content="Acolhimento, fé e recuperação para quem deseja recomeçar. Conheça a Pastoral da Sobriedade.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
@@ -13,64 +17,116 @@
     <p>“Libertar e promover a vida”</p>
 </header>
 
-<nav class="menu">
-    <a href="index.html">Início</a>
-    <a href="#encontros">Encontros</a>
-    <a href="campanhas.html">Campanhas</a>
-    <a href="contato.html">Contato</a>
+<nav class="menu" id="main-nav">
+    <a data-page="inicio" class="active">Início</a>
+    <a data-page="encontros">Encontros</a>
+    <a data-page="campanhas">Campanhas</a>
+    <a data-page="contato">Contato</a>
 </nav>
 
-<section class="hero">
-    <h2>Um caminho de libertação</h2>
-    <p>Acolhimento, fé e recuperação para quem deseja recomeçar.</p>
-    <a href="#contato" class="botao">Preciso de Ajuda</a>
-</section>
+<main id="content-area">
+    <!-- INÍCIO -->
+    <section id="inicio" class="active">
+        <div class="hero">
+            <img src="img/pastoral%20img%20logo.png" alt="Logotipo Pastoral da Sobriedade" style="width: 100%; max-width: 400px; margin-bottom: 30px;">
+            <h2>Um caminho de <br>libertação e fé</h2>
+            <p>Acolhimento humanizado para quem busca superar a dependência e reencontrar o sentido da vida.</p>
+            <button onclick="navigateTo('contato')" class="botao">Preciso de Ajuda</button>
+        </div>
 
-<section class="secao-missao">
-    <div class="missao-card">
-        <h3>🙏 Nossa Missão</h3>
-        <p>Acolher com amor quem sofre com dependência e oferecer um caminho de esperança através da fé, oração e convivência comunitária.</p>
-    </div>
-    <div class="missao-card">
-        <h3>❤️ Valores</h3>
-        <p>Dignidade, respeito, compaixão e fé. Acreditamos na possibilidade de recuperação e transformação para todos.</p>
-    </div>
-    <div class="missao-card">
-        <h3>🤝 Comunidade</h3>
-        <p>Ninguém se recupera sozinho. Aqui você encontra apoio de pessoas que entendem sua luta e estão no mesmo caminho.</p>
-    </div>
-</section>
+        <div class="grid-cards">
+            <div class="card">
+                <h3>🙏 Nossa Missão</h3>
+                <p>Acolher com amor e oferecer um caminho de esperança através da fé e convivência comunitária.</p>
+            </div>
+            <div class="card">
+                <h3>❤️ Nossos Valores</h3>
+                <p>Dignidade, respeito e compaixão. Acreditamos na transformação e no recomeço de cada ser humano.</p>
+            </div>
+            <div class="card">
+                <h3>🤝 Comunidade</h3>
+                <p>Ninguém caminha sozinho. Aqui você encontra o suporte necessário para sua jornada de sobriedade.</p>
+            </div>
+        </div>
+    </section>
 
-<section class="secao-encontros" id="encontros">
-    <h2>Encontros e Momentos de Oração</h2>
+    <!-- ENCONTROS -->
+    <section id="encontros">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="font-size: 2.5rem; color: var(--primary-dark);">Nossos Encontros</h2>
+            <p>Momentos de partilha, oração e fortalecimento mútuo.</p>
+        </div>
 
-    <div class="bloco-encontro">
-        <h3>Encontro Presencial</h3>
-        <p><strong>Sábado</strong> às 19:15</p>
-        <p>Momento de partilha, espiritualidade e apoio em grupo.</p>
-        <p class="local"><strong>📍 Local:</strong> Próximo à Escola Ximenes, Rua 15 de Novembro</p>
-    </div>
+        <div class="encontros-list">
+            <div class="encontro-item">
+                <div class="encontro-time">Sábado<br>19:15</div>
+                <div class="encontro-info">
+                    <h3>Encontro Presencial</h3>
+                    <p>Partilha de experiências e apoio em grupo baseado nos 12 passos.</p>
+                    <p style="color: var(--primary); font-size: 0.9rem; margin-top: 5px;">📍 Próximo à Escola Ximenes, Rua 15 de Novembro</p>
+                </div>
+            </div>
 
-    <div class="bloco-encontro">
-        <h3>Adoração ao Santíssimo</h3>
-        <p><strong>Segunda-feira</strong> às 19:15</p>
-        <p>Momento de oração e fortalecimento espiritual.</p>
-        <p class="local"><strong>📍 Local:</strong> Próximo à Escola Ximenes, Rua 15 de Novembro</p>
-    </div>
-</section>
+            <div class="encontro-item">
+                <div class="encontro-time">Segunda<br>19:15</div>
+                <div class="encontro-info">
+                    <h3>Adoração ao Santíssimo</h3>
+                    <p>Momento de silêncio, oração e fortalecimento espiritual na capela.</p>
+                    <p style="color: var(--primary); font-size: 0.9rem; margin-top: 5px;">📍 Próximo à Escola Ximenes, Rua 15 de Novembro</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section class="secao-contato" id="contato">
-    <h2>Entre em Contato</h2>
-    <p>Converse com nossa coordenação para mais informações ou pedido de ajuda.</p>
+    <!-- CAMPANHAS -->
+    <section id="campanhas">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="font-size: 2.5rem; color: var(--primary-dark);">Campanhas</h2>
+            <p>Conheça nossas ações sociais e projetos de conscientização.</p>
+        </div>
+        
+        <div class="aviso-em-breve">
+            <h3>🎯 Iniciativas em Planejamento</h3>
+            <p>Estamos preparando novas campanhas para 2026.</p>
+            <p>Acompanhe aqui as novidades e saiba como colaborar em breve.</p>
+        </div>
+    </section>
 
-    <a href="contato.html" class="botao-contato">
-        Falar com os Coordenadores
-    </a>
-</section>
+    <!-- CONTATO / COORDENAÇÃO -->
+    <section id="contato">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="font-size: 2.5rem; color: var(--primary-dark);">Entre em Contato</h2>
+            <p>Estamos aqui para ouvir e acolher. Não hesite em nos procurar.</p>
+        </div>
+
+        <div class="coordenadores-grid">
+            <div class="card card-coordenador">
+                <h3>Coordenadora Geral</h3>
+                <p><strong>Rosilene Coutinho</strong></p>
+                <a href="https://wa.me/5598981144072?text=Olá%20Rosilene,%20preciso%20de%20ajuda%20da%20Pastoral%20da%20Sobriedade"
+                   target="_blank" class="botao-whatsapp">
+                   Falar pelo WhatsApp
+                </a>
+            </div>
+
+            <div class="card card-coordenador">
+                <h3>Desenvolvimento e Apoio</h3>
+                <p><strong>Ezequiel Estevo</strong></p>
+                <a href="https://wa.me/5598986240028?text=Olá,%20gostaria%20de%20informações%20sobre%20a%20Pastoral%20da%20Sobriedade"
+                   target="_blank" class="botao-whatsapp">
+                   Falar pelo WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
 
 <footer class="rodape">
-    <p>© 2026 Pastoral da Sobriedade - Todos os direitos reservados</p>
+    <p>© 2026 Pastoral da Sobriedade - Maranhão, Brasil</p>
+    <a href="http://www.sobriedade.org.br/" target="_blank" style="color: var(--white); opacity: 0.8; text-decoration: none; font-size: 0.9rem; margin-top: 10px; display: inline-block;">Mais Detalhes: www.sobriedade.org.br</a>
+    <p style="margin-top: 10px; font-size: 0.8rem; opacity: 0.5;">A serviço da vida e da esperança.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

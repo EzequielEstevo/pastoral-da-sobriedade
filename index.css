@@ -1,176 +1,41 @@
+:root {
+    --primary: #0d47a1;
+    --primary-light: #42a5f5;
+    --primary-dark: #002171;
+    --secondary: #0bd626;
+    --secondary-dark: #08a31d;
+    --bg-light: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --white: #ffffff;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+    --radius: 12px;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 html {
     scroll-behavior: smooth;
 }
 
 body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f7f9;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-main);
     line-height: 1.6;
-    animation: fadeIn 0.6s ease-in;
+    overflow-x: hidden;
 }
 
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
-}
-
-/* ---------- CABEÇALHO ---------- */
-.cabecalho {
-    background-color: #0d47a1;
-    color: white;
-    text-align: center;
-    padding: 30px;
-}
-
-.cabecalho h1 {
-    margin: 10px 0;
-    font-size: 28px;
-}
-
-.cabecalho p {
-    margin: 5px 0;
-    font-size: 16px;
-    font-style: italic;
-}
-
-/* ---------- MENU NAVEGAÇÃO ---------- */
-.menu {
-    background-color: #1565c0;
-    text-align: center;
-    padding: 15px;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
-.menu a {
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
-    font-weight: bold;
-    transition: color 0.3s ease, transform 0.3s ease;
-    display: inline-block;
-    position: relative;
-}
-
-.menu a::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    bottom: -5px;
-    left: 0;
-    background-color: #0bd626;
-    transition: width 0.3s ease;
-}
-
-.menu a:hover {
-    color: #0bd626;
-    transform: translateY(-2px);
-}
-
-.menu a:hover::after {
-    width: 100%;
-}
-
-/* ---------- HERO ---------- */
-.hero {
-    text-align: center;
-    padding: 60px 20px;
-    background-color: #e3f2fd;
-}
-
-.hero h2 {
-    color: #0d47a1;
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-/* ---------- BOTÕES ---------- */
-.botao, .botao-contato {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 25px;
-    background-color: #0d47a1;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
-}
-
-.botao:hover, .botao-contato:hover {
-    background-color: #08306b;
-    transform: translateY(-3px);
-    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
-}
-
-/* ---------- SEÇÃO MISSÃO ---------- */
-.secao-missao {
-    padding: 50px 20px;
-    background-color: #ffffff;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 25px;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.missao-card {
-    background-color: #f4f7f9;
-    padding: 30px;
-    border-radius: 8px;
-    box-shadow: 0px 4px 8px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    animation: slideUp 0.6s ease-out;
-}
-
-.missao-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0px 8px 16px rgba(0,0,0,0.12);
-}
-
-.missao-card h3 {
-    color: #0d47a1;
-    margin-top: 0;
-    font-size: 20px;
-}
-
-.missao-card p {
-    color: #333;
-    line-height: 1.5;
-}
-
-/* ---------- SEÇÃO ENCONTROS ---------- */
-.secao-encontros {
-    padding: 50px 20px;
-    text-align: center;
-    background-color: #ffffff;
-}
-
-.secao-encontros h2 {
-    color: #0d47a1;
-    margin-bottom: 30px;
-}
-
-.bloco-encontro {
-    background-color: #e3f2fd;
-    margin: 20px auto;
-    padding: 25px;
-    max-width: 500px;
-    border-radius: 8px;
-    box-shadow: 0px 4px 8px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    animation: slideUp 0.6s ease-out;
-}
-
-@keyframes slideUp {
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(20px);
@@ -181,71 +46,263 @@ body {
     }
 }
 
-.bloco-encontro:hover {
-    transform: translateY(-5px);
-    box-shadow: 0px 8px 16px rgba(0,0,0,0.12);
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
 
-.bloco-encontro h3 {
-    color: #0d47a1;
-    margin-top: 0;
+@keyframes slideInFromRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
-.bloco-encontro .local {
-    color: #0d47a1;
+/* ---------- CABEÇALHO ---------- */
+.cabecalho {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    color: var(--white);
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: var(--shadow-md);
+}
+
+.cabecalho h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: -0.025em;
+}
+
+.cabecalho p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    font-style: italic;
+    font-weight: 300;
+}
+
+/* ---------- MENU NAVEGAÇÃO ---------- */
+.menu {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    box-shadow: var(--shadow-sm);
+    gap: 10px;
+}
+
+.menu a {
+    color: var(--text-muted);
+    text-decoration: none;
+    padding: 8px 16px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: var(--radius);
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.menu a:hover {
+    color: var(--primary);
+    background: rgba(13, 71, 161, 0.05);
+}
+
+.menu a.active {
+    color: var(--primary);
+    background: rgba(13, 71, 161, 0.1);
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    display: none; /* Hidden by default for SPA */
+}
+
+section.active {
+    display: block;
+    animation: fadeInUp 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+section.active > * {
+    animation: fadeInUp 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* ---------- HERO (Inicio) ---------- */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: radial-gradient(circle at top right, #e0f2fe, transparent), 
+                radial-gradient(circle at bottom left, #f0f9ff, transparent);
+    border-radius: var(--radius);
+    margin: 20px auto;
+}
+
+.hero h2 {
+    color: var(--primary-dark);
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* ---------- BOTÕES ---------- */
+.botao, .botao-contato, .botao-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 32px;
+    background-color: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: var(--radius);
+    font-weight: 700;
+    font-size: 1rem;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+    box-shadow: var(--shadow-md);
+}
+
+.botao:hover, .botao-contato:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.botao-whatsapp {
+    background-color: var(--secondary);
     margin-top: 15px;
-    font-size: 14px;
 }
 
-/* ---------- SEÇÃO CONTATO ---------- */
-.secao-contato {
-    padding: 50px 20px;
-    text-align: center;
-    background-color: #e3f2fd;
+.botao-whatsapp:hover {
+    background-color: var(--secondary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
 }
 
-.secao-contato h2 {
-    color: #0d47a1;
+/* ---------- CARDS ---------- */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: var(--bg-card);
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card h3 {
+    color: var(--primary);
     margin-bottom: 15px;
+    font-size: 1.5rem;
 }
 
-/* ---------- COORDENADORES ---------- */
-.secao-coordenadores {
-    padding: 50px 20px;
+/* ---------- ENCONTROS ---------- */
+.encontros-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+    margin: 40px auto 0;
+}
+
+.encontro-item {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.encontro-item:hover {
+    background: #f1f5f9;
+}
+
+.encontro-time {
+    background: var(--primary);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    font-weight: 800;
+    min-width: 120px;
     text-align: center;
-    background-color: #ffffff;
 }
 
-.secao-coordenadores h2 {
-    color: #0d47a1;
-    margin-bottom: 30px;
+.encontro-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+/* ---------- CAMPANHAS ---------- */
+.aviso-em-breve {
+    text-align: center;
+    padding: 100px 20px;
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    border: 2px dashed var(--primary-light);
+}
+
+/* ---------- COORDINATORS ---------- */
+.coordenadores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
 }
 
 .card-coordenador {
-    background-color: #f4f7f9;
-    margin: 20px auto;
-    padding: 25px;
-    max-width: 400px;
-    border-radius: 8px;
-    box-shadow: 0px 4px 8px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    animation: slideUp 0.6s ease-out;
-}
-
-.card-coordenador:hover {
-    transform: translateY(-5px);
-    box-shadow: 0px 8px 16px rgba(0,0,0,0.12);
-}
-
-.card-coordenador h3 {
-    color: #0d47a1;
-    margin-top: 0;
+    text-align: center;
 }
 
 /* ---------- RODAPÉ ---------- */
 .rodape {
-    background-color: #0d47a1;
-    color: white;
+    background-color: var(--primary-dark);
+    color: var(--white);
     text-align: center;
-    padding: 15px;
+    padding: 40px 20px;
+    margin-top: 60px;
 }
+
+.rodape p {
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .cabecalho h1 { font-size: 2rem; }
+    .hero h2 { font-size: 2.2rem; }
+    .encontro-item { flex-direction: column; text-align: center; }
+}
+.rodape a { transition: var(--transition); }
+.rodape a:hover { opacity: 1 !important; transform: translateY(-1px); }
