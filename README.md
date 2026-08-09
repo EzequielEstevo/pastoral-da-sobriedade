@@ -23,12 +23,16 @@ Site institucional desenvolvido para a **Pastoral da Sobriedade**, com informaç
 
 ```text
 pastoral-da-sobriedade/
-├── index.html
-├── index.css
 ├── img/
-│   └── pastoral img logo.png
-└── README.md
-```
+├── LICENSE
+├── README.md
+├── campanhas.css
+├── campanhas.html
+├── contato.css
+├── contato.html
+├── index.css
+├── index.html
+└── script.js
 
 ## 🚀 Execução
 
